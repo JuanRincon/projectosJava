@@ -1,0 +1,29 @@
+Cliente:
+El banco requiere un programa que entregue dinero en los cajeros a los clientes
+del banco y de otras redes bancarias reconocidas por el banco, además que entregué
+información sobre el saldo.
+
+Usuario:
+El cliente del banco necesita el servicio para tener dinero disponible, en la
+red de cajeros proporcionada por el banco, y obtener información sobre su saldo
+
+Requerimiento funcional:
+Entregar dinero disponible en los cajeros de a cuerdo al monto disponible de
+los clientes del banco y otras redes bancarias reconocidas por el banco
+
+Entregar información sobre el saldo en la cuenta de los clientes
+
+Mundo del problema:
+Los cajeros se comunican por red de datos a un servidor que contiene y administra los
+datos de las transacciones de los clientes, valida la identidad, y confirma los montos
+para entregar dinero si existe algún saldo a favor, también entrega información de saldos
+de los clientes.
+
+Requerimientos no funcionales:
+La red de cajeros tiene restricciones de entrega de dinero de acuerdo a los billetes de 
+mínima cuantia disponibles para la entrega
+Validación de la identidad de los clientes
+El tiempo mínimo de respuesta es de 10 segundos durante la transacción
+No podrán hacerse transacciones simultaneas desde diferentes cajeros al mismo cliente
+
+
